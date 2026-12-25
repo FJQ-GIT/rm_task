@@ -1,0 +1,7 @@
+../Core/Src/main.c:69:6:vTaskLED	24	static
+../Core/Src/main.c:85:6:vTaskQUEUE	40	static
+../Core/Src/main.c:111:6:HAL_UART_RxCpltCallback	56	static,ignoring_inline_asm
+../Core/Src/main.c:133:5:main	16	static
+../Core/Src/main.c:189:6:SystemClock_Config	72	static
+../Core/Src/main.c:233:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:251:6:Error_Handler	4	static,ignoring_inline_asm

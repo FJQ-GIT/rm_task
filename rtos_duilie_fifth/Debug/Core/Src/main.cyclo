@@ -1,0 +1,7 @@
+../Core/Src/main.c:69:6:vTaskLED	3
+../Core/Src/main.c:85:6:vTaskQUEUE	10
+../Core/Src/main.c:111:6:HAL_UART_RxCpltCallback	3
+../Core/Src/main.c:133:5:main	1
+../Core/Src/main.c:189:6:SystemClock_Config	3
+../Core/Src/main.c:233:6:HAL_TIM_PeriodElapsedCallback	2
+../Core/Src/main.c:251:6:Error_Handler	1
